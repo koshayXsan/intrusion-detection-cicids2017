@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+desktop.ini
+data/
+models/
+results/quick/
+*.csv
+!results/*.csv

@@ -1,0 +1,9 @@
+tensorflow>=2.22
+scikit-learn
+imbalanced-learn
+pandas
+numpy
+kagglehub
+matplotlib
+jupyter
+pytest
